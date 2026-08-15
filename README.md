@@ -21,3 +21,4 @@ This project analyzes school immunization coverage, exemption trends, and measle
 
 ## Data Privacy
 The original dataset is not included in this repository. The analysis code is provided for portfolio and reproducibility purposes.
+
